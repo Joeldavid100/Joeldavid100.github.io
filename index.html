@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Joel David López Cerrato | Portafolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">JL</div>
+    <ul class="nav-links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="nav-toggle" id="menuBtn" aria-label="Menú">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg-dots"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Desarrollador Web & Ingeniero en Computación</p>
+        <h1 class="hero-name">Joel David<br/><span>López Cerrato</span></h1>
+        <p class="hero-bio-short">Estudiante de Ingeniería en Ciencias de la Computación en la UNICAH, apasionado por crear soluciones digitales, desde aplicaciones web hasta sistemas embebidos con Arduino.</p>
+        <div class="hero-btns">
+          <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+          <a href="#contacto" class="btn-outline">Contactarme</a>
+        </div>
+      </div>
+      <div class="hero-img-wrapper">
+        <div class="hero-img-bg"></div>
+        <img src="foto.png" alt="Joel David López Cerrato" class="hero-img"/>
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Disponible para proyectos
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+      <p>Desplázate</p>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section class="about" id="sobre-mi">
+    <div class="section-label">01 — Sobre mí</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="section-title">Quién soy</h2>
+        <p>Nací el <strong>4 de octubre de 2006</strong> y desde joven me apasionó la tecnología. Actualmente curso <strong>Ingeniería en Ciencias de la Computación</strong> en la Universidad Católica de Honduras (UNICAH), Campus Sagrado Corazón de Jesús.</p>
+        <p>Me especializo en desarrollo web con HTML, CSS y JavaScript, aplicaciones de escritorio en C#, bases de datos con SQL Server, y proyectos de electrónica con Arduino. Me gusta construir proyectos que resuelvan problemas reales.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="10">0</span>+
+            <p>Proyectos</p>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="5">0</span>+
+            <p>Tecnologías</p>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="2">0</span>
+            <p>Años en carrera</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <h3>Stack tecnológico</h3>
+        <div class="skills-list">
+          <div class="skill-item">
+            <span>HTML / CSS / JS</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>C# / Windows Forms</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>SQL Server</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>Arduino / Electrónica</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <span>Git / GitHub</span>
+            <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="projects" id="proyectos">
+    <div class="section-label">02 — Proyectos</div>
+    <h2 class="section-title">Lo que he construido</h2>
+    <div class="projects-grid">
+
+      <div class="project-card" data-index="0">
+        <div class="card-icon">🧾</div>
+        <h3>GraphicArt — Sistema de Facturación</h3>
+        <p>Aplicación de escritorio en C# / Windows Forms para gestión de facturas, clientes y reportes. Incluye procedimientos almacenados, triggers de auditoría y exportación de datos.</p>
+        <div class="card-tags">
+          <span>C#</span><span>SQL Server</span><span>Windows Forms</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-index="1">
+        <div class="card-icon">🔐</div>
+        <h3>Sistema de Alarma con Arduino</h3>
+        <p>Alarma de seguridad con sensores MC38, pantalla OLED SSD1306 y control remoto vía Bluetooth (HC-06) usando una app Android desarrollada en MIT App Inventor.</p>
+        <div class="card-tags">
+          <span>Arduino</span><span>Bluetooth</span><span>OLED</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-index="2">
+        <div class="card-icon">📊</div>
+        <h3>Dashboard BI — Maven Roasters</h3>
+        <p>Análisis de más de 149,000 transacciones de una cafetería usando Looker Studio. Modelo estrella, métricas de ventas y reportes interactivos para toma de decisiones.</p>
+        <div class="card-tags">
+          <span>Looker Studio</span><span>BI</span><span>Excel</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-index="3">
+        <div class="card-icon">🌐</div>
+        <h3>Landing Page — Panadería</h3>
+        <p>Sitio web responsivo para una panadería con diseño mobile-first, galería de productos, sección de contacto y carrusel interactivo construido con CSS y JavaScript puro.</p>
+        <div class="card-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-index="4">
+        <div class="card-icon">🎠</div>
+        <h3>Carrusel Interactivo</h3>
+        <p>Componente de carrusel personalizado desarrollado sin librerías externas. Navegación por botones, transiciones suaves y soporte táctil para dispositivos móviles.</p>
+        <div class="card-tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="section-label">03 — Contacto</div>
+    <h2 class="section-title">Hablemos</h2>
+    <p class="contact-sub">¿Tienes un proyecto en mente o quieres colaborar? Escríbeme.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <a href="mailto:Joel.lopez0410@gmail.com" class="contact-link">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <p class="contact-type">Correo electrónico</p>
+            <p class="contact-value">Joel.lopez0410@gmail.com</p>
+          </div>
+        </a>
+        <a href="https://github.com/Joeldavid100" target="_blank" class="contact-link">
+          <div class="contact-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.207 11.387.6.113.793-.26.793-.577v-2.17c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </div>
+          <div>
+            <p class="contact-type">GitHub</p>
+            <p class="contact-value">Joeldavid100</p>
+          </div>
+        </a>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" id="nombre" placeholder="Tu nombre" required/>
+          <label for="nombre">Nombre</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" placeholder="Tu correo" required/>
+          <label for="email">Correo</label>
+        </div>
+        <div class="form-group">
+          <textarea id="mensaje" rows="4" placeholder="Tu mensaje..." required></textarea>
+          <label for="mensaje">Mensaje</label>
+        </div>
+        <button type="submit" class="btn-primary full-width">Enviar mensaje ✉</button>
+        <p class="form-success" id="formSuccess">¡Mensaje enviado! Pronto me pondré en contacto.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Joel David López Cerrato — Hecho con HTML, CSS & JS</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
